@@ -18,7 +18,7 @@ jobs:
     uses: stuttgart-things/stuttgart-things/.github/workflows/validate-terraform.yaml@main
     with:
       environment-name: k8s
-      runs-on: ghr-flux2-cluster-bootstrap-labda-test
+      runs-on: ubuntu-latest
       terraform-version: 1.8.4
       tflint-version: v0.51.1
       continue-error: false
