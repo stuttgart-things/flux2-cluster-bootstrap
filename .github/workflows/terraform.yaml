@@ -15,7 +15,7 @@ jobs:
   validate-terraform:
     if: github.event.ref == 'refs/heads/main'
     name: Validate
-    uses: stuttgart-things/github-workflow-templates/.github/workflows/call-validate-terraform.yaml@7d266621e5e67d233ee56ef5e0ec729fe1d44413 # v2.0.0
+    uses: stuttgart-things/github-workflow-templates/.github/workflows/call-validate-terraform.yaml@4bfd4b337a13667452badcaede18c1d74d38b199 # v2.1.0
     with:
       environment-name: k8s
       runs-on: ubuntu-latest
